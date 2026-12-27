@@ -50,13 +50,13 @@ window.PORTFOLIO = {
     { titre: "Un secteur sans frontières", confirme: true,
       texte: "Les réseaux européens sont interconnectés et leurs grands projets réunissent plusieurs pays. C'est le cadre international dans lequel je veux débuter." },
     { titre: "Construire au Maroc", confirme: true,
-      texte: "Le Maroc renforce son réseau et développe ses énergies renouvelables. Je veux y revenir avec un savoir-faire et créer de l'activité." }
+      texte: "Le Maroc renforce son réseau électrique et prépare une grande liaison HVDC entre le Sud et le Centre. Je veux y revenir avec un savoir-faire et créer de l'activité." }
   ],
 
   // Projet d'entreprise au Maroc. Domaine proposé : relis, corrige, puis mets confirme: true.
   entreprise: {
     confirme: true,
-    idee: "Créer un bureau d'études qui aide les industriels et les producteurs d'énergie renouvelable à se raccorder au réseau : études techniques, dimensionnement, suivi de la mise en service.",
+    idee: "Créer un bureau d'études spécialisé dans les réseaux électriques, au service des industriels et des gestionnaires de réseau : études de raccordement, dimensionnement, protections, suivi de la mise en service.",
     etapes: [
       "Pendant mes études : découvrir l'entrepreneuriat avec les dispositifs de l'école, comme Nstart ou le statut étudiant-entrepreneur.",
       "En Europe : apprendre à mener une étude de raccordement de bout en bout, puis à gérer un budget, une équipe et des clients.",
@@ -68,7 +68,7 @@ window.PORTFOLIO = {
   // Cours utiles au projet professionnel.
   coursPreferes: [
     { titre: "Réseaux électriques", texte: "La matière qui m'a le plus donné envie d'apprendre, et le cœur du métier que je vise." },
-    { titre: "Électronique de puissance", texte: "La base des convertisseurs qui raccordent le solaire, le stockage et les liaisons HVDC. SEF la prolonge avec les cellules de commutation." },
+    { titre: "Électronique de puissance", texte: "La base des convertisseurs utilisés dans les liaisons HVDC et dans la conduite des réseaux modernes. SEF la prolonge avec les cellules de commutation." },
     { titre: "Systèmes asservis", texte: "La base pour réguler une tension, un courant ou une puissance, avant la commande numérique du S8." }
   ],
 
@@ -131,8 +131,8 @@ window.PORTFOLIO = {
     confirme: true,
     bilan: [
       "Le poste source montre qu'un réseau n'est pas seulement fait de lignes. C'est un système complet, où l'énergie, les protections et les télécommunications doivent fonctionner ensemble. C'est cette vision d'ensemble que je cherche avec SEF.",
-      "C'est aussi un maillon de la transition énergétique : en France, environ 90 % de la puissance éolienne et solaire est raccordée au réseau de distribution. Ces installations s'y raccordent par des convertisseurs, dont SEF enseigne la commande.",
-      "Enfin, cela éclaire mon projet d'entreprise. Raccorder un producteur ou un industriel demande de comprendre ces ouvrages, leurs protections et leurs risques."
+      "C'est aussi un point sensible : un défaut dans un poste peut couper l'alimentation de nombreux clients. Il faut donc le détecter, l'isoler et rétablir le courant vite. Ce travail sur la protection et la conduite du réseau est ce qui m'attire dans ce métier.",
+      "Enfin, cela éclaire mon projet d'entreprise. Raccorder un site industriel demande de comprendre ces ouvrages, leurs protections et leurs risques."
     ]
   },
 

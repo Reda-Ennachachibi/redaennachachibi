@@ -89,7 +89,7 @@
     $('#visite').innerHTML = `<div class="pile"><p class="lead">${esc(V.resume)}</p><div class="fiche"><dl>${
       infos.filter(([k]) => plein(V[k])).map(([k, l]) => `<div><dt>${l}</dt><dd>${esc(V[k])}</dd></div>`).join('')}</dl>${
       vides.length ? bloc('', null, 'À écrire toi-même : ' + vides.join(', ') + ' (visite).') : ''}</div></div>` +
-      (V.confirme === true || brouillon ? `<div class="pile"><h3>Ce que j'en tire pour mon projet</h3>${(V.bilan || []).map(x => `<p>${esc(x)}</p>`).join('')}<p class="note">Chiffre : Enedis, 2026 <a href="#r12">[12]</a>.</p>${aConfirmer(V)}</div>` : '');
+      (V.confirme === true || brouillon ? `<div class="pile"><h3>Ce que j'en tire pour mon projet</h3>${(V.bilan || []).map(x => `<p>${esc(x)}</p>`).join('')}${aConfirmer(V)}</div>` : '');
     if (!$('#visite dl').children.length && !brouillon) $('#visite .fiche').remove();
   } else $('#visite').closest('[data-masquable]').hidden = true;
   if (!plein(P.declicExemple)) { manquants++; if (brouillon) $('#declic').innerHTML += '<div class="manque"><b>À compléter.</b> Un exemple précis : quel cours ou TP, quelle notion, ce qui t’a plu (declicExemple).</div>'; }
