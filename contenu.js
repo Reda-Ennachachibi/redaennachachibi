@@ -170,9 +170,9 @@ window.PORTFOLIO = {
   documents: {
     cvFr: "cv-fr.pdf",             // "cv-fr.pdf"
     cvEn: "cv-en.pdf",             // "cv-en.pdf"
-    lettre: "lettre-enedis-fr.pdf",
-    lettreEn: "lettre-enedis-en.pdf",
-    offre: "https://www.edf.fr/edf-recrute/offre/detail/2026-181014",   // remplace par "offre-enedis.pdf" dès que tu as le PDF de l'annonce
+    lettre: "lettre-fr.pdf",
+    lettreEn: "lettre-en.pdf",
+    offre: "https://careers.sse.com/jobs/hvdc-centre-engineering-summer-placement-glasgow-renfrewshire-renfrewshire-united-kingdom",   // remplace par "offre.pdf" dès que tu as le PDF de l'annonce
     diapos: "ppp-diapos.pdf",
     rapportStage: "",     // "rapport-stage-s6.pdf"
     certificatMjg: ""     // "certificat-my-job-glasses.pdf"
