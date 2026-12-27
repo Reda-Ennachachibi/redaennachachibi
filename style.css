@@ -43,6 +43,7 @@ section{padding-block:clamp(40px,5.5vw,76px)}
 .hero .txt p{margin-top:16px;max-width:54ch}.hero .txt .actions{max-width:none;margin-top:24px}
 .hero img{display:block;width:100%;height:clamp(280px,36vw,540px);object-fit:cover;object-position:62% 100%;margin-top:-24px}
 sup{line-height:0}
+video{display:block;width:100%;max-width:960px;aspect-ratio:16/9;height:auto;background:#14303d;border-radius:10px;margin-top:22px}
 .actions{max-width:none;display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
 .bouton{display:inline-flex;align-items:center;min-height:46px;padding:0 20px;border-radius:6px;background:var(--red);color:#fff;font-weight:700;text-decoration:none}
 .bouton:hover{background:var(--ink);color:#fff}

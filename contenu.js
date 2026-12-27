@@ -22,20 +22,20 @@ window.PORTFOLIO = {
     photo: "photo.jpg",   // à côté de index.html
     email: "reda.ennachachibi@etu.toulouse-inp.fr",
     linkedin: "https://www.linkedin.com/in/reda-ennachachibi-673ab7378/",
-    video: ""             // elevator pitch de 2-3 min en anglais, https://...
+    video: "#video"       // la vidéo est dans video.mp4, affichée dans l'onglet Projet pro
   },
 
   // 3 ou 4 phrases : d'où tu viens, ton parcours avant l'N7, pourquoi l'ingénierie.
-  presentation: "J'ai fait mes études à Casablanca : un baccalauréat général au lycée français Léon l'Africain, puis une classe préparatoire MPSI-MP au lycée Mohammed V.\n\nDepuis 2025, je me forme à l'électronique, à l'énergie électrique et à l'automatique à l'ENSEEIHT. À côté des cours, je travaille sur la batterie haute tension de la monoplace électrique du N7 Racing Team et je joue dans l'équipe de football de l'école.",
+  presentation: "I studied in Casablanca: first a French general baccalaureate at the Lycée Léon l'Africain, then two years of preparatory classes in mathematics and physics (MPSI-MP) at the Lycée Mohammed V.\n\nSince 2025, I have been studying electronics, electrical energy and automatic control at ENSEEIHT. Outside class, I work on the high-voltage battery of the N7 Racing Team's electric race car, and I play in the school football team.",
 
   parcours: [
-    { titre: "ENSEEIHT, Toulouse INP", dates: "2025-2028", texte: "Diplôme d'ingénieur en Électronique, Énergie Électrique et Automatique (3EA)." },
-    { titre: "Lycée Mohammed V, Casablanca", dates: "2023-2025", texte: "Classe préparatoire aux grandes écoles, MPSI puis MP." },
-    { titre: "Lycée français Léon l'Africain, Casablanca", dates: "2021-2023", texte: "Baccalauréat général, spécialités mathématiques et physique, mention très bien." }
+    { titre: "ENSEEIHT, Toulouse INP", dates: "2025-2028", texte: "Engineering degree in Electronics, Electrical Energy and Automatic Control (3EA)." },
+    { titre: "Lycée Mohammed V, Casablanca", dates: "2023-2025", texte: "Two-year preparatory classes for French engineering schools, in mathematics and physics (MPSI, then MP)." },
+    { titre: "Lycée français Léon l'Africain, Casablanca", dates: "2021-2023", texte: "French general baccalaureate, majors in mathematics and physics, highest honours (mention très bien)." }
   ],
 
   // Origine de la motivation.
-  declic: "Ce sont les cours sur les réseaux électriques qui m'ont le plus donné envie d'apprendre depuis mon entrée à l'école. C'est la matière qui m'intéresse le plus, et c'est elle qui guide mon choix de parcours.",
+  declic: "Since I joined the school, the power grid courses have been the ones that made me want to learn the most. It is the subject that interests me most, and it guides my choice of track.",
 
   // Un exemple précis : quel cours ou TP, quelle notion, ce qui a surpris ou plu.
   declicExemple: "",
@@ -43,61 +43,61 @@ window.PORTFOLIO = {
   // Autres motivations proposées. Relis, corrige avec tes mots, puis mets
   // confirme: true pour celles qui sont vraies. Les autres n'apparaîtront pas au jury.
   motivations: [
-    { titre: "Un métier utile à tous", confirme: true,
-      texte: "Hôpitaux, usines, logements : tout dépend d'un réseau qui fonctionne à chaque instant. J'aime l'idée de travailler sur un service que l'on remarque seulement quand il s'arrête." },
-    { titre: "Un défi technique complet", confirme: true,
-      texte: "Un réseau réunit l'électronique de puissance, la commande et le numérique. Je préfère comprendre un système entier plutôt que me limiter à un seul composant." },
-    { titre: "Un secteur sans frontières", confirme: true,
-      texte: "Les réseaux européens sont interconnectés et leurs grands projets réunissent plusieurs pays. C'est le cadre international dans lequel je veux débuter." },
-    { titre: "Construire au Maroc", confirme: true,
-      texte: "Le Maroc renforce son réseau électrique et prépare une grande liaison HVDC entre le Sud et le Centre. Je veux y revenir avec un savoir-faire et créer de l'activité." }
+    { titre: "A job that is useful to everyone", confirme: true,
+      texte: "Hospitals, factories, homes: everything depends on a grid that works at every moment. I like the idea of working on a service that people only notice when it stops." },
+    { titre: "A complete technical challenge", confirme: true,
+      texte: "A grid brings together power electronics, control and digital technology. I prefer to understand a whole system rather than focus on a single component." },
+    { titre: "A sector without borders", confirme: true,
+      texte: "European grids are interconnected, and their major projects bring several countries together. This is the international environment in which I want to start my career." },
+    { titre: "Building in Morocco", confirme: true,
+      texte: "Morocco is reinforcing its power grid and preparing a major HVDC link between the South and the Centre. I want to return with real expertise and create business there." }
   ],
 
   // Projet d'entreprise au Maroc. Domaine proposé : relis, corrige, puis mets confirme: true.
   entreprise: {
     confirme: true,
-    idee: "Créer une entreprise d'ingénierie spécialisée dans les réseaux électriques des sites industriels : études, réglage des protections, mise en service, puis suivi des installations.",
+    idee: "To start an engineering company specialised in the electrical networks of industrial sites: studies, protection settings, commissioning, then monitoring of the installations.",
     etapes: [
-      "Pendant mes études : découvrir l'entrepreneuriat avec les dispositifs de l'école, comme Nstart ou le statut étudiant-entrepreneur.",
-      "Revenus visés : des études et des mises en service au départ, puis des contrats annuels de suivi et de maintenance, plus réguliers.",
-      "En Europe : apprendre à mener une étude de réseau de bout en bout, puis à gérer un budget, une équipe et des clients.",
-      "Avant le retour : interroger une dizaine d'industriels marocains sur leurs besoins, puis tester mes services sur une première mission.",
-      "Si le projet n'est pas mûr en 2034 : prendre d'abord un poste de direction de projets au Maroc."
+      "During my studies: discover entrepreneurship through the school's programmes, such as Nstart or the French student-entrepreneur status.",
+      "Expected income: studies and commissioning at first, then yearly monitoring and maintenance contracts, which are more regular.",
+      "In Europe: learn to carry out a grid study from start to finish, then to manage a budget, a team and clients.",
+      "Before returning: ask about ten Moroccan industrial companies about their needs, then test my services on a first assignment.",
+      "If the project is not ready in 2034: first take a project management position in Morocco."
     ]
   },
 
   // Cours utiles au projet professionnel.
   coursPreferes: [
-    { titre: "Réseaux électriques", texte: "La matière qui m'a le plus donné envie d'apprendre, et le cœur du métier que je vise." },
-    { titre: "Électronique de puissance", texte: "La base des convertisseurs utilisés dans les liaisons HVDC et dans la conduite des réseaux modernes. SEF la prolonge avec les cellules de commutation." },
-    { titre: "Systèmes asservis", texte: "La base pour réguler une tension, un courant ou une puissance, avant la commande numérique du S8." }
+    { titre: "Power grids", texte: "The subject that made me want to learn the most, and the core of the job I am aiming for." },
+    { titre: "Power electronics", texte: "The basis of the converters used in HVDC links and in the operation of modern grids. SEF takes it further with switching cells." },
+    { titre: "Feedback control systems", texte: "The basis for regulating a voltage, a current or a power, before digital control in S8." }
   ],
 
   projets: [
-    { titre: "Batterie de la monoplace électrique, N7 Racing Team",
-      contexte: "L'équipe conçoit la monoplace électrique de l'école pour la compétition internationale Formula Student.",
-      role: "Membre du pôle Électronique, sur le système de gestion de la batterie (BMS).",
-      methode: "Surveillance des tensions et des températures des cellules, équilibrage, sécurité haute tension, dans le respect d'un règlement technique strict.",
+    { titre: "Battery of the electric race car, N7 Racing Team",
+      contexte: "The team designs the school's electric race car for the international Formula Student competition.",
+      role: "Member of the Electronics team, working on the battery management system (BMS).",
+      methode: "Monitoring of cell voltages and temperatures, balancing and high-voltage safety, in compliance with strict technical rules.",
       resultat: "",
-      lecon: "L'architecture d'un BMS, la sécurité d'une batterie lithium-ion haute tension et le travail en équipe pluridisciplinaire.",
-      pont: "Mesurer, protéger, équilibrer : ce sont aussi des fonctions essentielles d'un réseau électrique, où le stockage prend une place croissante.",
+      lecon: "The architecture of a BMS, the safety of a high-voltage lithium-ion battery, and teamwork across several disciplines.",
+      pont: "Measuring, protecting, balancing: these are also essential functions of a power grid, where storage plays a growing role.",
       fichier: "", lien: "" }
   ],
 
   competences: {
     techniques: [
-      "Simulation : Matlab, Simulink, PSpice",
-      "Programmation : C, Python, assembleur",
-      "Conception numérique : Quartus",
-      "Batteries : architecture d'un BMS, équilibrage, sécurité haute tension"
+      "Simulation: Matlab, Simulink, PSpice",
+      "Programming: C, Python, assembly language",
+      "Digital design: Quartus",
+      "Batteries: BMS architecture, balancing, high-voltage safety"
     ],
     humaines: [
-      "Travail en équipe : projet pluridisciplinaire du N7 Racing Team",
-      "Relation client : stage au service technico-commercial de CFIMU",
-      "Adaptabilité : trois services découverts en six semaines de stage",
-      "Rigueur : application du règlement technique de Formula Student"
+      "Teamwork: multidisciplinary project with the N7 Racing Team",
+      "Customer relations: internship in the technical sales department of CFIMU",
+      "Adaptability: three departments discovered in a six-week internship",
+      "Rigour: applying the Formula Student technical rules"
     ],
-    langues: ["Français et arabe : langues maternelles", "Anglais : B2", "Allemand : débutant"]
+    langues: ["French and Arabic: native languages", "English: B2", "German: beginner"]
   },
 
   // Facultatif. Laisse vide si tu n'as pas passé les tests : la partie n'apparaît pas.
@@ -109,14 +109,14 @@ window.PORTFOLIO = {
   // Entretiens réalisés sur My Job Glasses. « appris » et « impact » sont à écrire
   // toi-même, avec ce qui a réellement été dit. Prénoms seuls, car le site est public.
   mentors: [
-    { nom: "Jean-Charles", poste: "chef de projet et formateur en gestion de projets complexes", entreprise: "Safran", date: "29 octobre 2025",
-      interet: "Son métier est la gestion de projets complexes, l'étape que je vise après mes premières années d'études techniques.",
+    { nom: "Jean-Charles", poste: "project manager and trainer in complex project management", entreprise: "Safran", date: "29 October 2025",
+      interet: "This job is about managing complex projects, the step I am aiming for after my first years as a studies engineer.",
       appris: "", impact: "", fichier: "" },
-    { nom: "Enzo", poste: "ingénieur validation informatique et électronique", entreprise: "Airbus Defence and Space", date: "6 novembre 2025",
-      interet: "La validation d'équipements est une compétence utile aussi dans les réseaux, où chaque installation est testée avant sa mise en service.",
+    { nom: "Enzo", poste: "software and electronics validation engineer", entreprise: "Airbus Defence and Space", date: "6 November 2025",
+      interet: "Equipment validation is also a useful skill in power grids, where every installation is tested before it is commissioned.",
       appris: "", impact: "", fichier: "" },
     { nom: "Ranto", poste: "Key Account Manager", entreprise: "NOF Metal Coatings", date: "",
-      interet: "Son parcours réunit un diplôme d'ingénieur, une école de commerce et des expériences dans plusieurs pays européens : une double compétence utile pour créer une entreprise.",
+      interet: "This career combines an engineering degree, a business school and experience in several European countries: a double skill set that is useful for starting a company.",
       appris: "", impact: "", fichier: "" }
   ],
 
@@ -124,47 +124,47 @@ window.PORTFOLIO = {
   // « bilan » est un texte proposé : relis, corrige, puis mets confirme: true.
   visite: {
     entreprise: "Enedis",
-    date: "9 décembre 2026",
+    date: "9 December 2026",
     lieu: "",
-    resume: "Pendant la journée de visite d'entreprise, j'ai découvert Enedis et j'ai pu échanger avec la personne qui nous guidait.",
-    vu: "Un poste source, l'ouvrage central du réseau de distribution. Il fait passer l'électricité du réseau HTB au réseau HTA. Au programme : la protection des biens et des personnes, les régimes de neutre, les télécommunications (radio, fibre, satellite) et la gestion des risques, de la HTB à la très basse tension.",
-    echange: "Nous avons parlé du métier d'ingénieur en réseaux électriques et du parcours de l'énergie, jusqu'au consommateur. Cet échange m'a intéressé, car c'est le métier que je vise.",
+    resume: "During the company visit day, I discovered Enedis, the main French distribution grid operator, and talked with the person who was guiding us.",
+    vu: "A primary substation, the key facility of the distribution grid. It takes electricity from the high-voltage grid (HTB) to the medium-voltage grid (HTA). Topics covered: protection of people and property, neutral earthing systems, telecommunications (radio, fibre, satellite) and risk management, from high voltage down to extra-low voltage.",
+    echange: "We talked about the job of a power grid engineer and the path electricity takes to reach the consumer. I found it interesting because this is the job I am aiming for.",
     confirme: true,
     bilan: [
-      "Le poste source montre qu'un réseau n'est pas seulement fait de lignes. C'est un système complet, où l'énergie, les protections et les télécommunications doivent fonctionner ensemble. C'est cette vision d'ensemble que je cherche avec SEF.",
-      "C'est aussi un point sensible : un défaut dans un poste peut couper l'alimentation de nombreux clients. Il faut donc le détecter, l'isoler et rétablir le courant vite. Ce travail sur la protection et la conduite du réseau est ce qui m'attire dans ce métier.",
-      "Enfin, cela éclaire mon projet d'entreprise. Raccorder un site industriel demande de comprendre ces ouvrages, leurs protections et leurs risques."
+      "The substation shows that a grid is not only made of lines. It is a complete system, where power, protection and telecommunications must work together. This overall view is what I am looking for with SEF.",
+      "It is also a critical point: a fault in a substation can cut the supply of many customers. It must be detected and isolated, and power must be restored quickly. This work on grid protection and operation is what attracts me to the job.",
+      "Finally, it helps me with my business project. Connecting an industrial site requires an understanding of these facilities, their protection systems and their risks."
     ]
   },
 
   stages: [
-    { titre: "Stage d'observation de 6 semaines", entreprise: "Comptoir des Fournitures Industrielles du Maghreb (CFIMU), Casablanca", dates: "Juin et juillet 2026",
-      mission: "Découverte de trois services : technico-commercial (conseil et relation client), réparations (diagnostic et remise en état de matériel industriel) et logistique (stocks et expéditions).",
+    { titre: "6-week observation internship", entreprise: "Comptoir des Fournitures Industrielles du Maghreb (CFIMU), Casablanca", dates: "June and July 2026",
+      mission: "Discovery of three departments: technical sales (advice and customer relations), repairs (diagnosis and repair of industrial equipment) and logistics (stock and shipping).",
       resultat: "",
-      lecon: "Communiquer avec des clients, m'adapter à des métiers différents, m'organiser et respecter des délais.",
-      pont: "J'ai vu comment une entreprise industrielle marocaine s'organise autour de ses clients. C'est une première expérience utile pour créer un jour la mienne.",
+      lecon: "Communicating with customers, adapting to different jobs, organising my work and meeting deadlines.",
+      pont: "I saw how a Moroccan industrial company is organised around its customers. It is a useful first experience for starting my own company one day.",
       fichier: "" }
   ],
 
   // Mobilité : statut "faite", "confirmée" ou "prévue". Les semaines s'additionnent toutes seules.
   mobilite: [
-    { quoi: "Semestre 9 à NTNU", lieu: "Trondheim, Norvège", dates: "Automne 2027", semaines: 0, statut: "Demandée, en attente de réponse",
-      apport: "Étudier les réseaux électriques en anglais, dans un pays relié à ses voisins par des liaisons HVDC sous-marines.", fichier: "" },
-    { quoi: "Études d'ingénieur à l'ENSEEIHT", lieu: "Toulouse, France", dates: "Depuis 2025", semaines: 0, statut: "En cours",
-      apport: "Quitter Casablanca pour Toulouse : m'adapter à un nouveau pays et à une nouvelle façon d'étudier.", fichier: "" }
+    { quoi: "Semester 9 at NTNU", lieu: "Trondheim, Norway", dates: "Autumn 2027", semaines: 0, statut: "Requested, waiting for an answer",
+      apport: "Studying power grids in English, in a country connected to its neighbours by subsea HVDC links.", fichier: "" },
+    { quoi: "Engineering studies at ENSEEIHT", lieu: "Toulouse, France", dates: "Since 2025", semaines: 0, statut: "In progress",
+      apport: "Leaving Casablanca for Toulouse: adapting to a new country and a new way of studying.", fichier: "" }
   ],
 
   // Engagement citoyen : 40 h demandées sur les 3 ans. Les heures s'additionnent toutes seules.
   engagements: [
     { titre: "Clean walks", structure: "", dates: "", heures: 0,
-      action: "Je participe à des clean walks, des marches pendant lesquelles on ramasse les déchets.", competences: "", odd: "ODD 15, vie terrestre", fichier: "" },
-    { titre: "Journée WomeN7", structure: "avec le N7 Racing Team", dates: "", heures: 0,
-      action: "J'ai participé avec l'équipe à cette journée du programme étudiant qui sensibilise à l'égalité entre les femmes et les hommes dans l'ingénierie.", competences: "", odd: "ODD 5, égalité entre les sexes", fichier: "" }
+      action: "I take part in clean walks, where we pick up litter along the way.", competences: "", odd: "SDG 15, life on land", fichier: "" },
+    { titre: "WomeN7 day", structure: "with the N7 Racing Team", dates: "", heures: 0,
+      action: "I took part with the team in this day, organised by the student programme that raises awareness of gender equality in engineering.", competences: "", odd: "SDG 5, gender equality", fichier: "" }
   ],
 
   activites: [
-    { titre: "Football", texte: "Membre de l'équipe de football de l'Association sportive de l'ENSEEIHT." },
-    { titre: "N7 Racing Team", texte: "Membre du pôle Électronique de l'équipe qui conçoit la monoplace électrique de l'école." }
+    { titre: "Football", texte: "Member of the football team of the ENSEEIHT sports association." },
+    { titre: "N7 Racing Team", texte: "Member of the Electronics team, in the group that designs the school's electric race car." }
   ],
 
   documents: {
