@@ -56,11 +56,12 @@ window.PORTFOLIO = {
   // Projet d'entreprise au Maroc. Domaine proposé : relis, corrige, puis mets confirme: true.
   entreprise: {
     confirme: true,
-    idee: "Créer un bureau d'études spécialisé dans les réseaux électriques, au service des industriels et des gestionnaires de réseau : études de raccordement, dimensionnement, protections, suivi de la mise en service.",
+    idee: "Créer une entreprise d'ingénierie spécialisée dans les réseaux électriques des sites industriels : études, réglage des protections, mise en service, puis suivi des installations.",
     etapes: [
       "Pendant mes études : découvrir l'entrepreneuriat avec les dispositifs de l'école, comme Nstart ou le statut étudiant-entrepreneur.",
-      "En Europe : apprendre à mener une étude de raccordement de bout en bout, puis à gérer un budget, une équipe et des clients.",
-      "Avant le retour : rencontrer de futurs clients et partenaires marocains, et tester l'offre sur une première mission.",
+      "Revenus visés : des études et des mises en service au départ, puis des contrats annuels de suivi et de maintenance, plus réguliers.",
+      "En Europe : apprendre à mener une étude de réseau de bout en bout, puis à gérer un budget, une équipe et des clients.",
+      "Avant le retour : interroger une dizaine d'industriels marocains sur leurs besoins, puis tester mes services sur une première mission.",
       "Si le projet n'est pas mûr en 2034 : prendre d'abord un poste de direction de projets au Maroc."
     ]
   },
@@ -112,7 +113,7 @@ window.PORTFOLIO = {
       interet: "Son métier est la gestion de projets complexes, l'étape que je vise après mes premières années d'études techniques.",
       appris: "", impact: "", fichier: "" },
     { nom: "Enzo", poste: "ingénieur validation informatique et électronique", entreprise: "Airbus Defence and Space", date: "6 novembre 2025",
-      interet: "La validation d'équipements est une compétence que demande aussi l'offre HVDC que j'ai étudiée, avec ses essais et sa mise en service.",
+      interet: "La validation d'équipements est une compétence utile aussi dans les réseaux, où chaque installation est testée avant sa mise en service.",
       appris: "", impact: "", fichier: "" },
     { nom: "Ranto", poste: "Key Account Manager", entreprise: "NOF Metal Coatings", date: "",
       interet: "Son parcours réunit un diplôme d'ingénieur, une école de commerce et des expériences dans plusieurs pays européens : une double compétence utile pour créer une entreprise.",
@@ -169,9 +170,10 @@ window.PORTFOLIO = {
   documents: {
     cvFr: "cv-fr.pdf",             // "cv-fr.pdf"
     cvEn: "cv-en.pdf",             // "cv-en.pdf"
-    lettre: "",           // "lettre-motivation.pdf"
-    offre: "",            // "offre.pdf" : garde une copie, une annonce peut disparaître
-    diapos: "",           // "ppp-diapos.pdf" : 7 diapositives maximum
+    lettre: "lettre-enedis-fr.pdf",
+    lettreEn: "lettre-enedis-en.pdf",
+    offre: "https://www.edf.fr/edf-recrute/offre/detail/2026-181014",   // remplace par "offre-enedis.pdf" dès que tu as le PDF de l'annonce
+    diapos: "ppp-diapos.pdf",
     rapportStage: "",     // "rapport-stage-s6.pdf"
     certificatMjg: ""     // "certificat-my-job-glasses.pdf"
   },

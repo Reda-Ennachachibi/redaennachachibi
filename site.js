@@ -115,7 +115,7 @@
   };
   jauge('jaugeMob', P.mobilite, 'semaines', 17, 'semaines faites ou planifiées', () => true);
   jauge('jaugeRse', P.engagements, 'heures', 40, 'heures', () => true);
-  const docs = [['cvFr', 'CV en français'], ['cvEn', 'CV en anglais'], ['offre', "Offre d'emploi visée"], ['lettre', 'Lettre de motivation'],
+  const docs = [['cvFr', 'CV en français'], ['cvEn', 'CV en anglais'], ['lettre', 'Lettre de motivation en français'], ['lettreEn', 'Lettre de motivation en anglais'], ['offre', "Offre d'emploi choisie : Enedis"],
     ['diapos', 'Diapositives du jury PPP'], ['rapportStage', 'Rapport de stage S6'], ['certificatMjg', 'Certificat My Job Glasses']];
   const visibles = docs.filter(([k]) => { if (!plein(D[k])) manquants++; return plein(D[k]) || brouillon; });
   $('#docs').innerHTML = visibles.map(([k, l]) => plein(D[k])
