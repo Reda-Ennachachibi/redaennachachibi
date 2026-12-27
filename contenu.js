@@ -172,7 +172,7 @@ window.PORTFOLIO = {
     cvEn: "cv-en.pdf",             // "cv-en.pdf"
     lettre: "lettre-fr.pdf",
     lettreEn: "lettre-en.pdf",
-    offre: "https://careers.sse.com/jobs/hvdc-centre-engineering-summer-placement-glasgow-renfrewshire-renfrewshire-united-kingdom",   // remplace par "offre.pdf" dès que tu as le PDF de l'annonce
+    offre: "offre.pdf",
     diapos: "ppp-diapos.pdf",
     rapportStage: "",     // "rapport-stage-s6.pdf"
     certificatMjg: ""     // "certificat-my-job-glasses.pdf"
