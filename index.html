@@ -1,34 +1,268 @@
 <!doctype html>
 <html lang="fr">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Bonjour</title>
-  <style>
-    :root { color-scheme: light; font-family: system-ui, sans-serif; }
-    * { box-sizing: border-box; }
-    body {
-      min-height: 100vh;
-      margin: 0;
-      display: grid;
-      place-items: center;
-      background: #f5f7fb;
-      color: #172033;
-    }
-    main {
-      padding: 3rem 4rem;
-      border: 1px solid #e1e6ef;
-      border-radius: 1.25rem;
-      background: white;
-      box-shadow: 0 1rem 3rem rgb(23 32 51 / 8%);
-      text-align: center;
-    }
-    h1 { margin: 0; font-size: clamp(3rem, 12vw, 6rem); letter-spacing: -0.06em; }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>E-portfolio</title>
+<meta name="description" content="E-portfolio d'élève ingénieur 3EA à l'ENSEEIHT : projet professionnel dans les réseaux électriques, formation, mobilité et engagement.">
+<meta name="robots" content="noindex"><!-- absent des moteurs de recherche ; supprime cette ligne si tu veux y apparaître -->
+<link rel="icon" href="icone.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<script>document.documentElement.className = 'js'</script>
 </head>
 <body>
-  <main>
-    <h1>Bonjour&nbsp;!</h1>
-  </main>
+<a class="saut" href="#contenu">Aller au contenu</a>
+<div id="barre" hidden></div>
+<header><div class="w">
+  <a class="nom" href="#accueil" data-nom>E-portfolio</a>
+  <nav aria-label="Rubriques">
+    <a href="#accueil">Accueil</a>
+    <a href="#projet">Projet pro (PPP)</a>
+    <a href="#formation">Formation</a>
+    <a href="#mobilite">Mobilité</a>
+    <a href="#engagement">RSE et engagement</a>
+    <a href="#activites-page">Sport et activités</a>
+  </nav>
+</div></header>
+
+<main id="contenu">
+
+<!-- ==================== ACCUEIL ==================== -->
+<article id="accueil" data-titre="Accueil">
+  <div class="hero">
+    <div class="w txt">
+      <h1>Futur ingénieur en réseaux électriques, du convertisseur au réseau</h1>
+      <p class="lead">Je m'appelle <span data-nom>Reda</span>. Élève ingénieur en 2<sup>e</sup> année 3EA à l'ENSEEIHT, parcours Énergie, je veux participer à la construction des réseaux de demain, en Europe d'abord, puis au Maroc, où je veux créer mon entreprise.</p>
+      <p class="actions"><a class="bouton" href="#projet">Voir mon projet professionnel</a><a class="bouton b" href="#sef">Pourquoi le parcours SEF</a></p>
+    </div>
+    <img src="reseau.svg" alt="Une ligne à haute tension relie des éoliennes en mer à des panneaux solaires au pied de l'Atlas.">
+  </div>
+
+  <section><div class="w deux">
+    <div id="photo"></div>
+    <div class="pile">
+      <h2>Qui je suis</h2>
+      <div id="presentation" class="pile"></div>
+      <div id="liens"></div>
+    </div>
+  </div></section>
+
+  <section class="nuit"><div class="w">
+    <h2>Mon cap en une ligne</h2>
+    <p class="citation">Devenir ingénieur d'études réseaux et HVDC, acquérir cinq à six ans d'expérience sur de grands projets européens, puis rentrer au Maroc et y créer ma propre entreprise.</p>
+    <p class="note bas" lang="en">In English: I aim to become a power grid and HVDC studies engineer, gain five to six years of experience on major European projects, then return to Morocco and start my own company. The SEF track is my first choice for semester 8.</p>
+  </div></section>
+</article>
+
+<!-- ==================== PROJET PRO (PPP) ==================== -->
+<article id="projet" data-titre="Projet professionnel">
+  <div class="tete"><div class="w">
+    <h1>Mon projet professionnel</h1>
+    <p class="lead">Métier visé : <strong>ingénieur d'études réseaux électriques et HVDC</strong> (courant continu haute tension), puis la direction de projets et, à mon retour au Maroc, la création de mon entreprise. Mon premier choix pour le S8 est le parcours <strong>SEF, Systèmes Électriques du Futur</strong>.</p>
+    <p class="actions"><a class="bouton" href="#sef">Pourquoi SEF</a><a class="bouton b" href="#trajectoire">Ma trajectoire</a><a class="bouton b" href="#entretiens">Entretiens et stages</a><a class="bouton b" href="#dossier">CV, lettre et documents</a></p>
+  </div></div>
+
+  <section><div class="w deux">
+    <div><h2>Le besoin que j'ai identifié</h2></div>
+    <div class="pile">
+      <p class="citation">« En tant que futur ingénieur réseaux, j'ai besoin de maîtriser toute la chaîne, du convertisseur au réseau, car le solaire, l'éolien en mer, le stockage et les liaisons HVDC s'y raccordent par l'électronique de puissance. »</p>
+      <div id="declic" class="bas pile"></div>
+    </div>
+  </div>
+  <div class="w bas"><div id="motivations"></div></div>
+  <div class="w bas">
+    <h3>Ma démarche, inspirée du design thinking</h3>
+    <ol class="demarche">
+      <li><h3>Comprendre</h3><p>Lire une offre d'emploi réelle, étudier le secteur en Europe et au Maroc, interroger des ingénieurs, visiter Enedis.</p></li>
+      <li><h3>Définir</h3><p>Formuler mon besoin en une phrase, celle ci-dessus, pour guider mes choix.</p></li>
+      <li><h3>Imaginer</h3><p>Construire trois trajectoires possibles à dix ans, au lieu d'une seule.</p></li>
+      <li><h3>Prototyper</h3><p>Confronter ces trajectoires au terrain par des entretiens et un stage.</p></li>
+      <li><h3>Choisir</h3><p>Retenir le parcours utile aux trois trajectoires, puis réajuster après chaque retour.</p></li>
+    </ol>
+  </div></section>
+
+  <section class="ciel" id="sef"><div class="w">
+    <h2>Pourquoi SEF est mon premier choix</h2>
+    <p class="lead">L'école présente SEF comme le parcours pour « concevoir, piloter et dimensionner les systèmes de conversion de l'énergie électrique, du convertisseur au réseau » <a href="#r9">[9]</a>. C'est exactement le périmètre du métier que je vise.</p>
+    <table>
+      <thead><tr><th scope="col">Ce que demande le métier <a href="#r8" style="font-weight:400">[8]</a></th><th scope="col" class="sef">Ce que SEF m'apporte au S8</th><th scope="col">Ce qu'il me restera à acquérir</th></tr></thead>
+      <tbody>
+      <tr><th scope="row">Étudier le comportement dynamique de liaisons HVDC</th><td class="sef" data-l="Avec SEF au S8">Mécanismes de commutation et synthèse dynamique des interrupteurs (N8EE18)</td><td data-l="Ensuite">Convertisseurs pour réseaux HVDC, au S9 CERE</td></tr>
+      <tr><th scope="row">Développer des algorithmes de contrôle</th><td class="sef" data-l="Avec SEF au S8">Commande numérique (N8EE14), commande des convertisseurs (N8EE15), projet de commande rapprochée (N8EE18C)</td><td data-l="Ensuite">Commande des réseaux autonomes et smart grids, au S9</td></tr>
+      <tr><th scope="row">Tester et mettre en service des équipements</th><td class="sef" data-l="Avec SEF au S8">Des bureaux d'étude et projets, dont la chaîne de traction d'une voiture électrique (N8EE15E)</td><td data-l="Ensuite">L'expérience du terrain, pendant mes stages</td></tr>
+      <tr><th scope="row">Travailler avec d'autres spécialités sur de grands projets</th><td class="sef" data-l="Avec SEF au S8">Une vision large des sources : photovoltaïque, hydroélectricité, thermique (N8EE23)</td><td data-l="Ensuite">Gestion de projet et bureau d'étude industriel, au S9</td></tr>
+      <tr><th scope="row">Utiliser les logiciels du métier (PSCAD, PSS/E, PowerFactory)</th><td class="sef" data-l="Avec SEF au S8">Les bases de modélisation et de commande qui donnent un sens à ces outils</td><td data-l="Ensuite">La prise en main d'un de ces logiciels avant mon stage</td></tr>
+      </tbody>
+    </table>
+    <p class="bas"><strong>Je pars déjà avec des bases :</strong> Matlab, Simulink et PSpice, la programmation en C et en Python, et la sécurité d'une batterie haute tension avec le <a href="#projets">N7 Racing Team</a>.</p>
+    <h3 class="bas">Ce que j'ai comparé avant de choisir</h3>
+    <div class="trois">
+      <div><h3>SEF, mon premier choix</h3><p>Il part du composant et va jusqu'au système énergétique. Il prépare au S9 CERE, Conversion d'Énergie et Réseaux Électriques, la suite que je vise.</p></div>
+      <div><h3>SATR</h3><p>Temps réel, réseaux industriels, systèmes embarqués. Très utile pour la commande, mais centré sur l'informatique des systèmes plutôt que sur l'énergie.</p></div>
+      <div><h3>SM</h3><p>Matériaux, actionneurs, calcul électromagnétique. Un parcours passionnant pour concevoir des machines, plus éloigné du réseau.</p></div>
+    </div>
+  </div></section>
+
+  <section class="sable"><div class="w">
+    <h2>Un secteur qui investit, des deux côtés de la Méditerranée</h2>
+    <p>Le réseau devient la condition de la transition énergétique. Ces chiffres expliquent pourquoi je veux commencer en Europe et pourquoi cette expérience sera utile au Maroc.</p>
+    <div class="chiffres">
+      <h3>En Europe</h3>
+      <div><b>584 Md€</b><p>d'investissements jugés nécessaires dans les réseaux électriques de l'Union d'ici 2030 <a href="#r1">[1]</a>.</p></div>
+      <div><b>≈ 100 Md€</b><p>d'investissements envisagés d'ici 2040 sur le réseau de transport français, par RTE <a href="#r3">[3]</a>, <a href="#r4">[4]</a>.</p></div>
+      <div><b>≈ 60 %</b><p>des entreprises de l'énergie interrogées dans le monde par l'AIE signalent un manque de main-d'œuvre et de compétences <a href="#r2">[2]</a>.</p></div>
+      <h3>Au Maroc</h3>
+      <div><b>27 Md DH</b><p>et plus, annoncés début 2025 pour renforcer le réseau électrique en cinq ans <a href="#r6">[6]</a>.</p></div>
+      <div><b>3 GW</b><p>pour la future liaison HVDC Sud-Centre, longue d'environ 1 440 km, en phase d'études en juillet 2026 <a href="#r7">[7]</a>.</p></div>
+      <div><b>731 km</b><p>de réseau de transport à moderniser et à étendre grâce à un financement européen de 300 M€ <a href="#r5">[5]</a>.</p></div>
+    </div>
+  </div></section>
+
+  <section id="trajectoire"><div class="w">
+    <h2>Ma trajectoire sur dix ans</h2>
+    <ol class="ligne">
+      <li><b>2027</b><h3>S8 et stage de 3 mois</h3><p>SEF à l'ENSEEIHT, puis un stage en France, dans les réseaux ou l'électronique de puissance.</p></li>
+      <li><b>2027-2028</b><h3>S9 et projet de fin d'études</h3><p>Me spécialiser dans les réseaux, à NTNU en Norvège si ma mobilité est acceptée, sinon en CERE à l'ENSEEIHT. Puis faire mon PFE chez un gestionnaire de réseau ou un constructeur.</p></li>
+      <li><b>2028-2031</b><h3>Ingénieur d'études en Europe</h3><p>Études de réseau, raccordement de renouvelables, essais et mise en service sur site.</p></li>
+      <li><b>2031-2034</b><h3>Responsable de projet</h3><p>Coordonner une équipe, un budget et des clients : les compétences qu'il me faudra pour entreprendre.</p></li>
+      <li><b>Dès 2034</b><h3>Mon entreprise au Maroc</h3><p>Rentrer avec cinq à six ans d'expérience et créer mon entreprise dans l'énergie électrique.</p></li>
+    </ol>
+
+    <h3 class="bas" style="margin-top:56px">Trois plans, un même socle : SEF</h3>
+    <p>Chacun mène au même but, entreprendre au Maroc, avec une expertise différente.</p>
+    <div class="trois">
+      <div><h3>Plan A : études réseaux et HVDC</h3><p>SEF, puis NTNU ou CERE. Premier poste chez un gestionnaire de réseau ou un constructeur comme Hitachi Energy, Siemens Energy ou GE Vernova. Expertise pour entreprendre : les études de réseau.</p></div>
+      <div><h3>Plan B : intégration des renouvelables</h3><p>SEF, puis Éco-Énergie. Premier poste en conception et raccordement de centrales solaires ou éoliennes. Expertise pour entreprendre : les projets renouvelables.</p></div>
+      <div><h3>Plan C : thèse en entreprise (CIFRE)</h3><p>SEF, puis CERE et un doctorat sur les convertisseurs pour réseaux. Expertise pour entreprendre : une technologie de pointe. L'école indique que 10 à 20 % des CERE choisissent le doctorat <a href="#r9">[9]</a>.</p></div>
+    </div>
+  </div></section>
+
+  <section class="nuit" data-masquable><div class="w">
+    <h2>L'entreprise que je veux créer</h2>
+    <div id="entreprise" class="pile"></div>
+    <p class="bas">Le besoin est concret : depuis juin 2026, de nouvelles règles s'appliquent à l'autoproduction d'électricité au Maroc. Entre 11 kW et 5 MW, il faut une convention de raccordement, et une étude technique est obligatoire <a href="#r11">[11]</a>. SEF et CERE m'apportent les bases pour réaliser ce type d'étude.</p>
+  </div></section>
+
+  <section class="ciel" id="entretiens" data-masquable><div class="w">
+    <h2>Mes entretiens avec des ingénieurs</h2>
+    <div id="mentors"></div>
+  </div></section>
+
+  <section class="sable" id="visite-enedis" data-masquable><div class="w">
+    <h2>Ma visite chez Enedis</h2>
+    <div id="visite" class="deux"></div>
+  </div></section>
+
+  <section data-masquable><div class="w">
+    <h2>Mes stages et expériences</h2>
+    <div id="stages"></div>
+  </div></section>
+
+  <section class="ciel" data-masquable><div class="w">
+    <h2>Ce que je sais de ma façon de travailler</h2>
+    <div id="tests"></div>
+  </div></section>
+
+  <section id="dossier" data-masquable><div class="w">
+    <h2>Mon dossier de candidature</h2>
+    <p>L'offre que j'ai analysée est un poste de <a href="https://www.hitachienergy.com/careers/open-jobs/details/JID3-219740">System Study Engineer en HVDC chez Hitachi Energy</a>, à Västerås, en Suède. Elle est ouverte aux jeunes diplômés.</p>
+    <ul class="docs" id="docs"></ul>
+  </div></section>
+
+  <section class="sable"><div class="w">
+    <h2>Sources</h2>
+    <ol class="biblio">
+      <li id="r1">Commission européenne, « Commission sets out actions to accelerate the roll-out of electricity grids », communiqué IP/23/6044, 2023. [En ligne]. Disponible sur : <a href="https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_23_6044/IP_23_6044_EN.pdf">ec.europa.eu</a></li>
+      <li id="r2">Agence internationale de l'énergie, <em>World Energy Employment 2026</em>, résumé, 2026. [En ligne]. Disponible sur : <a href="https://www.iea.org/reports/world-energy-employment-2026/executive-summary">iea.org</a></li>
+      <li id="r3">Commission de régulation de l'énergie, communiqué sur le schéma décennal de développement du réseau de RTE, 23 février 2026. [En ligne]. Disponible sur : <a href="https://www.cre.fr/fileadmin/Documents/Communiques_de_presse/2026/260223_CP_CRE_SDDR_RTE.pdf">cre.fr</a></li>
+      <li id="r4"><em>Le Journal des Grandes Écoles</em>, « RTE investit 100 milliards d'euros dans le réseau entre 2025 et 2040 », entretien avec F. Rivoire, octobre 2026. [En ligne]. Disponible sur : <a href="https://www.mondedesgrandesecoles.fr/rte-investit-100-milliards-deuros-dans-le-reseau-entre-2025-et-2040-linterview-de-florent-rivoire/">mondedesgrandesecoles.fr</a></li>
+      <li id="r5">Banque européenne d'investissement, communiqué 2025-218 sur le financement du réseau de l'ONEE, 23 mai 2025. [En ligne]. Disponible sur : <a href="https://www.eib.org/en/press/all/2025-218-l-onee-leve-300-millions-d-euros-aupres-de-la-bei-la-kfw-et-l-ue-pour-financer-le-renforcement-de-son-reseau-electrique">eib.org</a></li>
+      <li id="r6"><em>Finances News Hebdo</em>, « Réseau électrique au Maroc : plus de 27 milliards de DH d'investissements prévus d'ici 2030 », 29 janvier 2025. [En ligne]. Disponible sur : <a href="https://fnh.ma/article/actualites-marocaines/onee-reseau-electrique-maroc">fnh.ma</a></li>
+      <li id="r7">S. Naoumi, « La future liaison électrique Sud-Centre du Maroc entre dans sa phase d'études géotechniques », <em>Le Matin</em>, 10 juillet 2026. [En ligne]. Disponible sur : <a href="https://lematin.ma/economie/la-future-liaison-electrique-sud-centre-du-maroc-avance/355157">lematin.ma</a></li>
+      <li id="r8">Hitachi Energy, offre « System Study Engineer », HVDC System Performance, Västerås, réf. R0142187, octobre 2026. [En ligne]. Disponible sur : <a href="https://www.hitachienergy.com/careers/open-jobs/details/JID3-219740">hitachienergy.com</a></li>
+      <li id="r9">ENSEEIHT, « S8 tronc commun et parcours SEF, Systèmes Électriques du Futur », présentation aux élèves 3EA, 2026.</li>
+      <li id="r10">B. Burnett et D. Evans, <em>Designing Your Life: How to Build a Well-Lived, Joyful Life</em>. New York : Alfred A. Knopf, 2016.</li>
+      <li id="r11">J. Claude, I. Froment Meurice et Y. Fassi Fihri, « Autoproduction d'énergie électrique au Maroc : ce que change la publication simultanée du décret d'application et du tarif de cession », Fidal, 20 mars 2026. [En ligne]. Disponible sur : <a href="https://www.fidal.com/actualites/autoproduction-denergie-electrique-au-maroc-ce-que-change-la-publication-simultanee-du">fidal.com</a></li>
+      <li id="r12">Enedis, « Le point de vue d'Enedis sur le Schéma de Développement Du Réseau (SDDR) de RTE », cahier d'acteur n<sup>o</sup> 50, débat public, janvier 2026. [En ligne]. Disponible sur : <a href="https://www.debatpublic.fr/sites/default/files/2026-01/SDDR-CA50-Enedis.pdf">debatpublic.fr</a></li>
+      <li id="r13">NTNU, fiches des cours <a href="https://www.ntnu.edu/studies/courses/TET4205">TET4205</a>, <a href="https://www.ntnu.edu/studies/courses/TET4125">TET4125</a>, <a href="https://www.ntnu.edu/studies/courses/TET4160">TET4160</a> et <a href="https://www.ntnu.edu/studies/courses/TET4005">TET4005</a>, automne 2026. [En ligne]. Disponible sur : ntnu.edu</li>
+      <li id="r14">Statnett, « NordLink in operation », 11 mai 2021. [En ligne]. Disponible sur : <a href="https://www.statnett.no/en/about-statnett/news-and-press-releases/news-archive-2021/nordlink-in-operation2/">statnett.no</a>. Hitachi Energy, « NSL Link ». [En ligne]. Disponible sur : <a href="https://www.hitachienergy.com/news-and-events/customer-stories/nsl-link">hitachienergy.com</a></li>
+    </ol>
+    <div data-masquable class="bas"><h3>Remerciements</h3><div id="merci"></div></div>
+  </div></section>
+</article>
+
+<!-- ==================== FORMATION ==================== -->
+<article id="formation" data-titre="Formation">
+  <div class="tete"><div class="w"><h1>Ma formation d'ingénieur</h1>
+    <p class="lead">Département 3EA de l'ENSEEIHT (Toulouse INP) : électronique, énergie électrique et automatique.</p></div></div>
+  <section><div class="w">
+    <h2>Un parcours tourné vers l'énergie</h2>
+    <div class="trois">
+      <div><h3>S7 : parcours Énergie</h3><p>Mon semestre actuel, premier pas vers la conversion d'énergie et les réseaux.</p></div>
+      <div><h3>S8 : SEF, mon premier choix</h3><p>Commande des systèmes électriques, cellules de commutation et systèmes énergétiques. <a href="#sef">Lire mes raisons</a>.</p></div>
+      <div><h3>S9 : NTNU ou CERE</h3><p>J'ai demandé <a href="#ntnu">un semestre à NTNU</a>, en Norvège. Sinon, CERE à l'ENSEEIHT : réseaux de puissance, HVDC, smart grids et micro-réseaux.</p></div>
+    </div>
+  </div></section>
+  <section class="sable" data-masquable><div class="w"><h2>Mes études</h2><div id="parcours"></div></div></section>
+  <section class="ciel" data-masquable><div class="w"><h2>Les cours qui préparent mon projet</h2><div id="cours"></div></div></section>
+  <section data-masquable><div class="w"><h2>Mes projets techniques</h2><div id="projets"></div></div></section>
+  <section class="ciel" id="competences"><div class="w"><h2>Mes compétences</h2>
+    <div class="trois">
+      <div data-masquable><h3>Techniques</h3><div id="techniques"></div></div>
+      <div data-masquable><h3>Humaines</h3><div id="humaines"></div></div>
+      <div data-masquable><h3>Langues</h3><div id="langues"></div></div>
+    </div></div></section>
+</article>
+
+<!-- ==================== MOBILITÉ ==================== -->
+<article id="mobilite" data-titre="Mobilité internationale">
+  <div class="tete"><div class="w"><h1>Ma mobilité internationale</h1>
+    <p class="lead">Venir du Maroc étudier en France est ma première mobilité : elle dépasse déjà les 17 semaines demandées par l'école. J'ai aussi demandé à faire mon S9 en Norvège, parce que mon projet est européen.</p>
+    <div id="jaugeMob"></div></div></div>
+  <section data-masquable><div class="w"><h2>Ma feuille de route</h2><div id="mobilites"></div></div></section>
+  <section class="ciel" id="ntnu"><div class="w"><h2>SEF au S8, puis NTNU au S9</h2>
+    <p class="lead">SEF me donne les bases : la commande, les convertisseurs et les systèmes énergétiques. Un S9 à NTNU me permettrait de les appliquer aux réseaux, en anglais. Si ma demande n'est pas acceptée, je vise CERE à l'ENSEEIHT, avec le même objectif.</p>
+    <h3 class="bas">Le programme que je vise : quatre cours en anglais, 30 crédits ECTS <a href="#r13" style="font-weight:400">[13]</a></h3>
+    <div class="fiches">
+      <div class="fiche"><h3>Power System Analysis 2</h3><p>Calcul de répartition des puissances, courts-circuits et réseaux déséquilibrés, avec des outils en Python : la base d'une étude de réseau.</p></div>
+      <div class="fiche"><h3>Advanced Power Electronics</h3><p>Conception, modulation et commande des convertisseurs, jusqu'aux onduleurs à trois niveaux : la suite directe de SEF.</p></div>
+      <div class="fiche"><h3>Insulating Materials for High Voltage Applications</h3><p>Isolation, claquage et vieillissement des matériaux : ce qui fait la fiabilité des équipements haute tension.</p></div>
+      <div class="fiche"><h3>Electricity Markets in Sustainable Energy Systems</h3><p>Rôle des producteurs, des consommateurs et des gestionnaires de réseau : utile pour créer mon entreprise.</p></div>
+    </div>
+    <p class="bas">La Norvège est aussi un terrain concret : deux liaisons HVDC sous-marines de 1 400 MW la relient à l'Allemagne et au Royaume-Uni. Les stations de la seconde viennent de Hitachi Energy, l'entreprise dont j'ai étudié l'offre d'emploi <a href="#r14">[14]</a>.</p>
+  </div></section>
+  <section class="sable"><div class="w"><h2>La suite de mon parcours international</h2>
+    <p>Je n'ai pas de pays unique en tête : je cherche d'abord les projets et les équipes où j'apprendrai le plus.</p>
+    <div class="trois">
+      <div><h3>Plan A : un constructeur HVDC</h3><p>La Suède est une piste concrète pour mon PFE ou mon premier poste : l'offre que j'ai étudiée y est basée, à Västerås.</p></div>
+      <div><h3>Plan B : l'éolien en mer</h3><p>L'Allemagne, les Pays-Bas ou le Danemark raccordent des parcs en mer du Nord à leur réseau. J'ai commencé l'allemand.</p></div>
+      <div><h3>Plan C : un laboratoire européen</h3><p>Une expérience de recherche en électronique de puissance, avant une éventuelle thèse.</p></div>
+    </div></div></section>
+</article>
+
+<!-- ==================== RSE ==================== -->
+<article id="engagement" data-titre="RSE et engagement">
+  <div class="tete"><div class="w"><h1>RSE et engagement citoyen</h1>
+    <p class="lead">L'école demande 40 heures d'engagement bénévole sur trois ans.<span id="introRse"> Voici mes actions et ce qu'elles m'apprennent.</span></p>
+    <div id="jaugeRse"></div></div></div>
+  <section data-masquable><div class="w"><h2>Mes actions</h2><div id="engagements"></div></div></section>
+  <section class="sable"><div class="w deux"><div><h2>Le lien avec mon métier</h2></div><div class="pile">
+    <p>Renforcer un réseau, c'est permettre à plus d'énergie renouvelable d'arriver jusqu'aux usagers. Mon projet rejoint ainsi deux objectifs de développement durable de l'ONU : l'énergie propre et d'un coût abordable (ODD 7) et la lutte contre les changements climatiques (ODD 13).</p>
+    <p>Une ligne a aussi un impact sur les paysages, les riverains et les ressources. Un bon ingénieur doit savoir l'écouter, l'expliquer et le réduire.</p></div></div></section>
+</article>
+
+<!-- ==================== SPORT ==================== -->
+<article id="activites-page" data-titre="Sport et activités">
+  <div class="tete"><div class="w"><h1>Sport et autres activités</h1><p class="lead">Ce qui me fait avancer en dehors des cours.</p></div></div>
+  <section data-masquable><div class="w"><div id="activites"></div></div></section>
+</article>
+</main>
+
+<footer><div class="w">
+  <span><span data-nom>Reda</span>, élève ingénieur 3EA, ENSEEIHT, Toulouse INP, 2026-2027</span>
+  <span>Site réalisé avec l'aide d'un outil d'IA (Claude) pour le code, la recherche documentaire et la rédaction.</span>
+</div></footer>
+<script src="contenu.js"></script>
+<script src="site.js"></script>
 </body>
 </html>
